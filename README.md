@@ -35,70 +35,19 @@ MS in Computer Software Engineering at Northeastern University (graduating Decem
 
 ## Architecture flows
 
-### ICD-11 coding cascade
-
-```mermaid
-flowchart LR
-    A["Approximate disease name"] --> B["LoRA fine-tuned Qwen2.5-7B"]
-    B --> C["Self-consistency: 5 sampled answers"]
-    C --> D{"At least 4 agree and code exists?"}
-    D -- Yes --> Z["ICD-11 code"]
-    D -- No --> E["RAG over disease knowledge base"]
-    E --> F{"Code found and name similar?"}
-    F -- Yes --> Z
-    F -- No --> G["ReAct agent: WHO ICD API search"]
-    G --> H{"Code appears in tool result?"}
-    H -- Yes --> Z
-    H -- No --> I["Best remaining candidate: fallback"]
-    I --> Z
-    J["Codex evaluation agent"] --> K["MCP server"] --> L["Google Colab GPU"]
-```
-
-### Merchy-AI
-
-```mermaid
-flowchart LR
-    Seller --> App["Flask seller platform"]
-    App --> Ops["Inventory and listing tools"]
-    Ops --> Sync["Shopify and eBay sync"]
-    App --> Chat["Support chatbot / ReAct agent"]
-    Chat --> Model["Fine-tuned Qwen2.5-7B<br/>LoRA via Unsloth"]
-    App --> Search["Listing search"]
-    Search --> DB["PostgreSQL + pgvector"]
-    CI["GitHub Actions CI"] --> Test["Tests"] --> Image["Docker container"] --> Deploy["Kubernetes deployment"]
-```
-
-### Healthcare Plan Management API
-
-```mermaid
-flowchart LR
-    Client --> Auth["OAuth 2.0 / JWT authentication"]
-    Auth --> API["Flask REST API"]
-    API <--> Redis
-    Client <-->|"ETag concurrency control"| API
-    API --> Result["API response"]
-    Note["Benchmark: 3,400 req/s<br/>23 ms p95"] -.-> API
-```
-
-### Carpooling platform
-
-```mermaid
-flowchart LR
-    Rider --> UI["Next.js frontend<br/>React + TypeScript"]
-    UI <--> Maps["Google Maps API integration"]
-    UI --> Rides["Ride-sharing app"]
-```
+<img src="https://raw.githubusercontent.com/LiweiWang-Serena/LiweiWang-Serena/main/assets/architecture-flows.svg" alt="Architecture flow diagrams for the featured projects" width="100%" />
 
 ### More projects
 
+- [Diet and Fitness Tracker](https://github.com/LiweiWang-Serena/Diet-and-Fitness-Tracker): Java app for tracking nutrition and activity.
 - [PawPal+](https://github.com/studyinghardfoever/applied-ai-system-project-PawPal-): agentic pet-care assistant using Gemini function calling across seven tools, with session state shared between the AI chat and Streamlit forms, rate-limit retries, and a cap on tool steps.
 - [DocuBot](https://github.com/LiweiWang-Serena/ai110-module4tinker-docubot-starter): retrieval-augmented question answering over documents.
 
 ## Tech stack
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL
 - **LLM and AI:** LoRA fine-tuning (Unsloth), RAG, ReAct agents, MCP, self-consistency, evaluation
-- **Backend and data:** Flask, PostgreSQL, pgvector, Redis, Elasticsearch
+- **Backend and data:** Flask, PostgreSQL, pgvector, Redis, Elasticsearch, Apache Kafka
 - **Frontend:** React, Next.js, Tailwind CSS
 - **DevOps:** Docker, Kubernetes, GitHub Actions
 - **Testing:** pytest, Postman, ApacheBench

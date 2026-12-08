@@ -44,6 +44,16 @@ Full-stack ride-sharing app with a React and TypeScript frontend and Google Maps
 
 <img src="https://raw.githubusercontent.com/LiweiWang-Serena/LiweiWang-Serena/main/assets/carpooling-platform.svg" alt="Carpooling platform architecture flow" width="100%" />
 
+## 🧩 Featured algorithms
+
+### <a href="https://github.com/LiweiWang-Serena/code/tree/main/Data%20Structures%20%26%20Algorithms"><img src="https://img.shields.io/badge/%F0%9F%A7%A9_Data_Structures_%26_Algorithms-OPEN-4b2a24?style=for-the-badge&labelColor=4b2a24&logo=github&logoColor=ff5b45" alt="Data Structures and Algorithms solutions"></a>
+
+90 problem folders with NeetCode interview solutions, covering arrays and hash maps, two pointers, sliding windows, stacks, binary search, linked lists, trees, heaps, graphs, intervals, greedy methods, and backtracking.
+
+`Algorithms` `Data Structures` `NeetCode` `Problem Solving`
+
+
+
 ### More projects
 
 - [Diet and Fitness Tracker](https://github.com/LiweiWang-Serena/Diet-and-Fitness-Tracker): Java app for tracking nutrition and activity.

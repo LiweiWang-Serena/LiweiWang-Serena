@@ -1,43 +1,49 @@
-<h1 align="center">Liwei Wang</h1>
-<p align="center">AI, LLM applications, software and data systems</p>
+# Liwei Wang
 
-<p align="center">
-  <a href="https://github.com/LiweiWang-Serena?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Projects-263445?style=for-the-badge" alt="Explore all projects"></a>
-</p>
+MS in Computer Software Engineering at Northeastern University (graduating December 2026). I build LLM applications end to end: fine-tuning, retrieval, agents, evaluation, and deployment.
 
----
+**Open to new-grad software engineering and AI engineering roles.**
 
-## ✨ Featured Projects
+## Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ Merchy-AI</h3>
-      <p>A multichannel commerce demo for inventory and order sync, procurement reporting, and an AI customer-support assistant with retrieval and agent workflows.</p>
-      <p><strong>Tech:</strong> Python · Flask · React · TypeScript · SQLite · PostgreSQL · Docker · MLflow · RAG</p>
-      <p><a href="https://github.com/LiweiWang-Serena/Merchy-AI"><img src="https://img.shields.io/badge/Explore_Merchy--AI-ff5b45?style=for-the-badge" alt="Explore Merchy-AI"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏥 Healthcare Plan Management API</h3>
-      <p>A REST API for healthcare plan data with CRUD operations, Google OAuth 2.0 authentication, JSON Schema validation, Redis storage, ETags, and optimistic locking.</p>
-      <p><strong>Tech:</strong> Python · Flask · REST · OAuth 2.0 · JWT · JSON Schema · Redis · Postman</p>
-      <p><a href="https://github.com/LiweiWang-Serena/healthcare-plan-management-api"><img src="https://img.shields.io/badge/Explore_Healthcare_API-ff5b45?style=for-the-badge" alt="Explore Healthcare Plan API"></a></p>
-    </td>
-  </tr>
-</table>
+### [ICD-11 coding cascade](https://github.com/LiweiWang-Serena/Adv-Techniques-with-LLM-final)
 
-## 🧰 Technical Skills Across Projects
+Maps approximate disease names, such as “LTBI,” to ICD-11 codes with four confidence-gated stages: a LoRA-fine-tuned Qwen2.5-7B, self-consistency, RAG over a disease knowledge base, and a ReAct agent that searches the WHO ICD API. Targeted refinements raised accuracy from 69% to 86% on the 100-input evaluation set. Because refinements were developed after reviewing this set, 86% is an optimistic result and needs validation on fresh data. A Codex agent runs the evaluation on Colab GPUs through an MCP server.
 
-<table>
-  <tr><td>
-    <p><strong>Languages:</strong> Python · Java · JavaScript · TypeScript · SQL · Bash</p>
-    <p><strong>AI &amp; LLM:</strong> PromptOps · LoRA fine-tuning · RAG · ReAct agents · Tool calling · Embeddings · Model evaluation</p>
-    <p><strong>Backend &amp; APIs:</strong> Flask · REST API design · CRUD · OAuth 2.0 · JWT · JSON Schema · ETags · Redis</p>
-    <p><strong>Frontend:</strong> React · TypeScript · JavaScript · HTML/CSS</p>
-    <p><strong>Data &amp; delivery:</strong> SQLite · PostgreSQL · Apache Kafka · Data pipelines · Docker · Kubernetes · Google Colab · MLflow · pytest · Postman</p>
-  </td></tr>
-</table>
+`Python` `LoRA` `RAG` `ReAct` `MCP` `Google Colab`
 
-## More
+### [Merchy-AI](https://github.com/LiweiWang-Serena/Merchy-AI)
 
-Browse the [full repository list](https://github.com/LiweiWang-Serena?tab=repositories) or view the [ICD-11 cascade presentation](https://github.com/LiweiWang-Serena/Adv-Techniques-with-LLM-final/tree/main/presentations).
+Seller platform for an e-commerce company, started during my internship at Paul Eagle Auctions and continued independently: inventory and listing tools, Shopify and eBay sync, and a support chatbot developed into a ReAct agent running on a fine-tuned Qwen2.5-7B (LoRA via Unsloth). Listing search runs on pgvector; the app is containerized with Docker, deployed on Kubernetes, and tested in CI with GitHub Actions.
+
+`Python` `Flask` `PostgreSQL` `pgvector` `Docker` `Kubernetes` `GitHub Actions`
+
+### [Healthcare Plan Management API](https://github.com/LiweiWang-Serena/healthcare-plan-management-api)
+
+REST API built with Flask and Redis, with OAuth 2.0 / JWT authentication and ETag-based concurrency control. Benchmarked at 3,400 requests per second with 23 ms p95 latency.
+
+`Python` `Flask` `Redis` `OAuth 2.0` `JWT`
+
+### [Carpooling platform](https://github.com/LiweiWang-Serena/carpooling-platform)
+
+Full-stack ride-sharing app with a React and TypeScript frontend and Google Maps API integration.
+
+`React` `TypeScript` `Next.js` `Google Maps API`
+
+### More projects
+
+- [PawPal+](https://github.com/studyinghardfoever/applied-ai-system-project-PawPal-): agentic pet-care assistant using Gemini function calling across seven tools, with session state shared between the AI chat and Streamlit forms, rate-limit retries, and a cap on tool steps.
+- [DocuBot](https://github.com/LiweiWang-Serena/ai110-module4tinker-docubot-starter): retrieval-augmented question answering over documents.
+
+## Tech stack
+
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **LLM and AI:** LoRA fine-tuning (Unsloth), RAG, ReAct agents, MCP, self-consistency, evaluation
+- **Backend and data:** Flask, PostgreSQL, pgvector, Redis, Elasticsearch
+- **Frontend:** React, Next.js, Tailwind CSS
+- **DevOps:** Docker, Kubernetes, GitHub Actions
+- **Testing:** pytest, Postman, ApacheBench
+
+## Background
+
+Before moving into software, I was a sales manager at Lexus in China, leading a 20-person team.
